@@ -1,6 +1,6 @@
 # Contact / Admission Form
 
-A simple and clean Contact / Admission Form made with HTML and CSS.
+A simple and clean Contact / Admission Form made with HTML and CSS.https://zunairazainab088-coder.github.io/Contact-Admission-Form/
 
 ## Purpose
 This form is for students who want to apply for admission or contact the institute.
